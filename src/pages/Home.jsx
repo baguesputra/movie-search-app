@@ -2,7 +2,8 @@ import { useState } from "react";
 import { searchMovies } from "../services/api";
 import SearchBar from "../components/SearchBar";
 import MovieCard from "../components/MovieCard";
-
+const [loading, setLoading] = useState(false);
+const [error, setError] = useState(null);
 const Home = () => {
   const [movies, setMovies] = useState([]);
 
